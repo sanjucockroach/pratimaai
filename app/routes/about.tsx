@@ -111,35 +111,19 @@ export default function AboutRoute() {
       />
       <TeamCarouselHero />
 
-      <section className="about-statement">
-        <div>
-          <p className="utility-label">Connecting dots</p>
-          <h2>The logo is an operating idea, not a decoration.</h2>
-        </div>
-        <div>
-          <p>PRATIMA AI works across applied intelligence, software and education.</p>
-          <p>The connection is a shared method: understand the people and work, define the system, build it clearly and remain available after release.</p>
-        </div>
-      </section>
-
-      {/* Executive Leadership & Real Team Showcase Section */}
-      <section className="bg-[#090909] text-white py-24 sm:py-32" aria-labelledby="team-leadership-heading">
+      {/* Executive Leadership & Real Team Showcase Section (Directly Below Hero) */}
+      <section className="bg-[#090909] text-white py-16 sm:py-24 md:py-32 border-b border-white/10" aria-labelledby="team-leadership-heading">
         <div className="w-[var(--content)] mx-auto px-4 sm:px-6">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 border-b border-white/10 pb-8 gap-6">
-            <div>
-              <p className="text-[#ffbe4a] text-xs font-mono uppercase tracking-[0.2em] mb-3">
-                Executive Leadership
-              </p>
-              <h2 id="team-leadership-heading" className="text-4xl sm:text-6xl font-light tracking-tight text-white">
-                The minds & engineering behind PRATIMA AI.
-              </h2>
-            </div>
-            <p className="text-white/70 max-w-md text-sm sm:text-base leading-relaxed">
-              Co-founded and led by <strong>Prashanth (CEO & Founder)</strong> and <strong>Sanjeeva Reddy (CTO & Co-Founder)</strong>, bringing together vision, engineering discipline, and operational execution.
+          <div className="mb-10 sm:mb-16 border-b border-white/10 pb-6 sm:pb-8">
+            <p className="text-[#ffbe4a] text-xs font-mono uppercase tracking-[0.2em] mb-2 sm:mb-3">
+              Executive Leadership
             </p>
+            <h2 id="team-leadership-heading" className="text-3xl sm:text-5xl md:text-6xl font-light tracking-tight text-white max-w-3xl">
+              The minds & engineering behind PRATIMA AI.
+            </h2>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {realTeamMembers.map((member) => (
               <div
                 key={member.name}
@@ -154,8 +138,8 @@ export default function AboutRoute() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#090909] via-transparent to-transparent opacity-90" />
                 </div>
-                <div className="p-6 relative z-10 -mt-12 bg-gradient-to-t from-[#090909] via-[#090909]/90 to-transparent pt-8">
-                  <span className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-[#ffbe4a] text-[#090909] mb-3">
+                <div className="p-5 sm:p-6 relative z-10 -mt-12 bg-gradient-to-t from-[#090909] via-[#090909]/95 to-transparent pt-8">
+                  <span className="inline-block px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider bg-[#ffbe4a] text-[#090909] mb-2 sm:mb-3">
                     {member.role}
                   </span>
                   <h3 className="text-xl sm:text-2xl font-semibold text-white group-hover:text-[#ffbe4a] transition-colors">
@@ -166,6 +150,17 @@ export default function AboutRoute() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="about-statement">
+        <div>
+          <p className="utility-label">Connecting dots</p>
+          <h2>The logo is an operating idea, not a decoration.</h2>
+        </div>
+        <div>
+          <p>PRATIMA AI works across applied intelligence, software and education.</p>
+          <p>The connection is a shared method: understand the people and work, define the system, build it clearly and remain available after release.</p>
         </div>
       </section>
 
