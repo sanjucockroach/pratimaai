@@ -11,8 +11,8 @@
   - **Schools and EdTech**: Responsible AI education platforms that build teacher AI-fluency and institutional confidence.
   - **CRM & LMS Portals with AI Infrastructure**: Intelligent portals with embedded autonomous AI agents for customer operations and adaptive student workflows.
 - [Work](https://pratimaai.com/work): System maps, platform deliveries, and real operational outcomes.
-- [About](https://pratimaai.com/about): Leadership team and operating principles.
-  - Leadership & Founders: Prashanth (CEO & Founder), Sanjeeva Reddy (CTO & Executive Technical Leader), Riya (CFO & HR), Varun (President), Sai Dhanush (Vice President).
+- [About](https://pratimaai.com/about): Co-founders, executive leadership team, and operating principles.
+  - Founders & Executive Leadership: Prashanth (CEO & Founder) and Sanjeeva Reddy (CTO & Co-Founder), alongside Riya (CFO & HR), Varun (President), and Sai Dhanush (Vice President).
   - Principles: Start with the work, Make the connection visible ("If a system can't explain its own answer, we don't consider it finished"), Build for operation, Keep people responsible.
 - [Blog & Perspectives](https://pratimaai.com/blog): Editorial insights and open community views on AI architecture, software maintainability, and learning systems.
 - [Contact](https://pratimaai.com/contact): Direct project inquiries and partnership discussions.
@@ -21,6 +21,7 @@
 
 - Company Name: PRATIMA AI
 - Tagline: Connecting Dots
+- Co-Founders & Leadership: Prashanth (CEO & Founder) and Sanjeeva Reddy (CTO & Co-Founder)
 - Headquarters / Region: India (Operating globally across sectors)
 - Contact Email: infopratimaai@gmail.com
 - Direct WhatsApp: +91 70268 11812

@@ -56,41 +56,36 @@ export default function HomeRoute() {
         "@type": "Person",
         "name": "Prashanth",
         "jobTitle": "CEO & Founder",
-        "worksFor": { "@type": "Organization", "name": "PRATIMA AI" }
+        "worksFor": { "@type": "Organization", "name": "PRATIMA AI" },
       },
       {
         "@type": "Person",
         "name": "Sanjeeva Reddy",
-        "jobTitle": "CTO",
-        "worksFor": { "@type": "Organization", "name": "PRATIMA AI" }
-      }
+        "jobTitle": "CTO & Co-Founder",
+        "worksFor": { "@type": "Organization", "name": "PRATIMA AI" },
+      },
     ],
     "employee": [
       {
         "@type": "Person",
         "name": "Prashanth",
-        "jobTitle": "CEO & Founder"
+        "jobTitle": "CEO & Founder",
       },
       {
         "@type": "Person",
         "name": "Sanjeeva Reddy",
-        "jobTitle": "CTO"
+        "jobTitle": "CTO & Co-Founder",
       },
       {
         "@type": "Person",
         "name": "Riya",
-        "jobTitle": "CFO & HR"
+        "jobTitle": "CFO & HR",
       },
       {
         "@type": "Person",
         "name": "Varun",
-        "jobTitle": "President"
+        "jobTitle": "President",
       },
-      {
-        "@type": "Person",
-        "name": "Sai Dhanush",
-        "jobTitle": "Vice President"
-      }
     ],
     "contactPoint": {
       "@type": "ContactPoint",
