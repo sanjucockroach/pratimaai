@@ -51,6 +51,47 @@ export default function HomeRoute() {
     "url": siteConfig.siteUrl,
     "logo": `${siteConfig.siteUrl}/assets/og-pratima.png`,
     "description": siteConfig.description,
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Prashanth",
+        "jobTitle": "CEO & Founder",
+        "worksFor": { "@type": "Organization", "name": "PRATIMA AI" }
+      },
+      {
+        "@type": "Person",
+        "name": "Sanjeeva Reddy",
+        "jobTitle": "CTO",
+        "worksFor": { "@type": "Organization", "name": "PRATIMA AI" }
+      }
+    ],
+    "employee": [
+      {
+        "@type": "Person",
+        "name": "Prashanth",
+        "jobTitle": "CEO & Founder"
+      },
+      {
+        "@type": "Person",
+        "name": "Sanjeeva Reddy",
+        "jobTitle": "CTO"
+      },
+      {
+        "@type": "Person",
+        "name": "Riya",
+        "jobTitle": "CFO & HR"
+      },
+      {
+        "@type": "Person",
+        "name": "Varun",
+        "jobTitle": "President"
+      },
+      {
+        "@type": "Person",
+        "name": "Sai Dhanush",
+        "jobTitle": "Vice President"
+      }
+    ],
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": siteConfig.whatsappNumber,

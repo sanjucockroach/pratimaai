@@ -23,8 +23,48 @@ const principles = [
 ] as const;
 
 export default function AboutRoute() {
+  const aboutSchema = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About PRATIMA AI",
+    "url": `${siteConfig.siteUrl}/about`,
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "PRATIMA AI",
+      "url": siteConfig.siteUrl,
+      "logo": `${siteConfig.siteUrl}/assets/og-pratima.png`,
+      "founder": [
+        {
+          "@type": "Person",
+          "name": "Prashanth",
+          "jobTitle": "CEO & Founder",
+          "worksFor": { "@type": "Organization", "name": "PRATIMA AI" }
+        },
+        {
+          "@type": "Person",
+          "name": "Sanjeeva Reddy",
+          "jobTitle": "CTO",
+          "worksFor": { "@type": "Organization", "name": "PRATIMA AI" }
+        }
+      ],
+      "employee": [
+        { "@type": "Person", "name": "Prashanth", "jobTitle": "CEO & Founder" },
+        { "@type": "Person", "name": "Sanjeeva Reddy", "jobTitle": "CTO" },
+        { "@type": "Person", "name": "Riya", "jobTitle": "CFO & HR" },
+        { "@type": "Person", "name": "Varun", "jobTitle": "President" },
+        { "@type": "Person", "name": "Sai Dhanush", "jobTitle": "Vice President" }
+      ]
+    }
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(aboutSchema).replace(/</g, "\\u003c"),
+        }}
+      />
       <TeamCarouselHero />
 
       <section className="about-statement">
