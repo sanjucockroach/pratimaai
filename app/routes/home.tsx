@@ -58,12 +58,6 @@ export default function HomeRoute() {
         "jobTitle": "CEO & Founder",
         "worksFor": { "@type": "Organization", "name": "PRATIMA AI" },
       },
-      {
-        "@type": "Person",
-        "name": "Sanjeeva Reddy",
-        "jobTitle": "CTO & Co-Founder",
-        "worksFor": { "@type": "Organization", "name": "PRATIMA AI" },
-      },
     ],
     "employee": [
       {
@@ -74,7 +68,7 @@ export default function HomeRoute() {
       {
         "@type": "Person",
         "name": "Sanjeeva Reddy",
-        "jobTitle": "CTO & Co-Founder",
+        "jobTitle": "CTO",
       },
       {
         "@type": "Person",

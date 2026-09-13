@@ -8,13 +8,13 @@ export const meta: MetaFunction = () => [
   {
     name: "description",
     content:
-      "PRATIMA AI is co-founded and led by Prashanth (CEO & Founder) and Sanjeeva Reddy (CTO & Co-Founder), connecting applied intelligence, custom software, and education systems.",
+      "PRATIMA AI is founded by Prashanth (CEO & Founder) and led with Sanjeeva Reddy (CTO), connecting applied intelligence, custom software, and education systems.",
   },
   { property: "og:title", content: "About Leadership & Practice | PRATIMA AI" },
   {
     property: "og:description",
     content:
-      "PRATIMA AI executive leadership — Led by Prashanth (CEO & Founder) and Sanjeeva Reddy (CTO & Co-Founder).",
+      "PRATIMA AI executive leadership — Prashanth (CEO & Founder) and Sanjeeva Reddy (CTO).",
   },
   { property: "og:image", content: `${siteConfig.siteUrl}/assets/og-pratima.png` },
   { property: "og:url", content: `${siteConfig.siteUrl}/about` },
@@ -39,9 +39,9 @@ const realTeamMembers = [
   },
   {
     name: "Sanjeeva Reddy",
-    role: "CTO & Co-Founder",
+    role: "CTO",
     image: "/assets/sanjeeva.png",
-    bio: "Chief Technology Officer & Co-Founder at PRATIMA AI. Architecting AI agent infrastructure, custom software engineering, and platform scale.",
+    bio: "Chief Technology Officer at PRATIMA AI. Architecting AI agent infrastructure, custom software engineering, and platform scale.",
   },
   {
     name: "Riya",
@@ -64,18 +64,12 @@ export default function AboutRoute() {
     "name": "PRATIMA AI",
     "url": `${siteConfig.siteUrl}/about`,
     "logo": `${siteConfig.siteUrl}/assets/og-pratima.png`,
-    "description": "PRATIMA AI is co-founded and led by Prashanth (CEO & Founder) and Sanjeeva Reddy (CTO & Co-Founder).",
+    "description": "PRATIMA AI is founded by Prashanth (CEO & Founder) and led with Sanjeeva Reddy (CTO).",
     "founder": [
       {
         "@type": "Person",
         "name": "Prashanth",
         "jobTitle": "CEO & Founder",
-        "worksFor": { "@type": "Organization", "name": "PRATIMA AI" },
-      },
-      {
-        "@type": "Person",
-        "name": "Sanjeeva Reddy",
-        "jobTitle": "CTO & Co-Founder",
         "worksFor": { "@type": "Organization", "name": "PRATIMA AI" },
       },
     ],
@@ -88,7 +82,7 @@ export default function AboutRoute() {
       {
         "@type": "Person",
         "name": "Sanjeeva Reddy",
-        "jobTitle": "Chief Technology Officer & Co-Founder",
+        "jobTitle": "Chief Technology Officer",
       },
       {
         "@type": "Person",
