@@ -1,4 +1,7 @@
+import { motion } from "motion/react";
 import type { MetaFunction } from "react-router";
+import { Link } from "react-router";
+import { AmbientVideo } from "~/components/AmbientVideo";
 import { ContactActions } from "~/components/ContactActions";
 import { TeamCarouselHero } from "~/components/TeamCarouselHero";
 import { siteConfig } from "~/content/site";
@@ -65,8 +68,37 @@ export default function AboutRoute() {
           __html: JSON.stringify(aboutSchema).replace(/</g, "\\u003c"),
         }}
       />
-      <TeamCarouselHero />
 
+      {/* Primary Cinematic Hero Section */}
+      <section className="about-cinema" aria-labelledby="about-heading">
+        <AmbientVideo
+          className="about-cinema__video"
+          poster="/assets/hero-poster.png"
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260328_091828_e240eb17-6edc-4129-ad9d-98678e3fd238.mp4"
+        />
+        <div className="about-cinema__wash" />
+        <motion.div
+          className="about-cinema__content"
+          initial={{ opacity: 1, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.35, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
+        >
+          <p className="utility-label">About PRATIMA AI</p>
+          <h1 id="about-heading">
+            <span>Purpose.</span>
+            <span>Connected.</span>
+          </h1>
+          <p>A central intelligence connects distinct fields without flattening what makes each one different.</p>
+          <div className="about-cinema__actions">
+            <Link className="soft-button" to="#principles">How we work</Link>
+            <a className="dark-button" href={siteConfig.whatsappNumber ? `https://wa.me/${siteConfig.whatsappNumber}` : "/contact"}>
+              Start a conversation
+            </a>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* Statement Section */}
       <section className="about-statement">
         <div>
           <p className="utility-label">Connecting dots</p>
@@ -78,18 +110,36 @@ export default function AboutRoute() {
         </div>
       </section>
 
+      {/* Team Section with Real Photos */}
+      <TeamCarouselHero />
+
+      {/* Principles Section */}
       <section id="principles" className="principles" aria-labelledby="principles-heading">
-        <div className="principles__heading"><p className="utility-label utility-label--light">Operating principles</p><h2 id="principles-heading">The discipline behind the connection.</h2></div>
+        <div className="principles__heading">
+          <p className="utility-label utility-label--light">Operating principles</p>
+          <h2 id="principles-heading">The discipline behind the connection.</h2>
+        </div>
         <div className="principles-list">
           {principles.map(([title, detail], index) => (
-            <article key={title}><span>{String(index + 1).padStart(2, "0")}</span><h3>{title}</h3><p>{detail}</p></article>
+            <article key={title}>
+              <span>{String(index + 1).padStart(2, "0")}</span>
+              <h3>{title}</h3>
+              <p>{detail}</p>
+            </article>
           ))}
         </div>
       </section>
 
+      {/* Closing Contact Section */}
       <section className="closing-contact">
-        <div><p className="utility-label">Talk with us</p><h2>Start with a useful question.</h2></div>
-        <div><p>We can help clarify whether the work needs AI, software, education technology or a connection between them.</p><ContactActions compact /></div>
+        <div>
+          <p className="utility-label">Talk with us</p>
+          <h2>Start with a useful question.</h2>
+        </div>
+        <div>
+          <p>We can help clarify whether the work needs AI, software, education technology or a connection between them.</p>
+          <ContactActions compact />
+        </div>
       </section>
     </>
   );
