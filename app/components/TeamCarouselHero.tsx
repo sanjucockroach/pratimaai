@@ -13,7 +13,7 @@ interface TeamMember {
 
 export const TEAM_FIGURES: readonly TeamMember[] = [
   { name: "Prashanth", role: "CEO & Founder", src: "https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/1.02464a56.png", bg: "#F4845F", panel: "#F79B7F", linkedinUrl: "https://www.linkedin.com/company/pratima-ai" },
-  { name: "Sanjeeva Reddy", role: "CTO", src: "https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/3.4df853b4.png", bg: "#6BBF7A", panel: "#85CC92", linkedinUrl: "https://www.linkedin.com/company/pratima-ai" },
+  { name: "M Sanjeeva Reddy", role: "CTO", src: "https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/3.4df853b4.png", bg: "#6BBF7A", panel: "#85CC92", linkedinUrl: "https://www.linkedin.com/in/sanjeeva-reddy-ai/" },
   { name: "Riya", role: "CFO & HR", src: "https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/2.b977faab.png", bg: "#E882B4", panel: "#ED9DC4", linkedinUrl: "https://www.linkedin.com/company/pratima-ai" },
   { name: "Varun", role: "President", src: "https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/4.4457fbce.png", bg: "#6EB5FF", panel: "#8DC4FF", linkedinUrl: "https://www.linkedin.com/company/pratima-ai" },
   { name: "Sai Dhanush", role: "Vice President", src: "https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/1.02464a56.png", bg: "#F4845F", panel: "#F79B7F", linkedinUrl: "https://www.linkedin.com/company/pratima-ai" },

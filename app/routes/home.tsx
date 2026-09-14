@@ -67,8 +67,12 @@ export default function HomeRoute() {
       },
       {
         "@type": "Person",
-        "name": "Sanjeeva Reddy",
-        "jobTitle": "CTO",
+        "@id": "https://pratimaai.com/#cto",
+        "name": "M Sanjeeva Reddy",
+        "alternateName": ["Sanjeeva Reddy", "M. Sanjeeva Reddy"],
+        "jobTitle": "Chief Technology Officer",
+        "sameAs": ["https://www.linkedin.com/in/sanjeeva-reddy-ai/"],
+        "url": "https://www.linkedin.com/in/sanjeeva-reddy-ai/",
       },
       {
         "@type": "Person",

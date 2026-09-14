@@ -36,24 +36,28 @@ const realTeamMembers = [
     role: "CEO & Founder",
     image: "/assets/prashanth.jpg",
     bio: "Chief Executive Officer & Founder at PRATIMA AI. Leading company strategy, agency growth, and client intelligence partnerships.",
+    linkedinUrl: "https://www.linkedin.com/company/pratima-ai",
   },
   {
-    name: "Sanjeeva Reddy",
+    name: "M Sanjeeva Reddy",
     role: "CTO",
     image: "/assets/sanjeeva.png",
-    bio: "Chief Technology Officer at PRATIMA AI. Architecting AI agent infrastructure, custom software engineering, and platform scale.",
+    bio: "Chief Technology Officer (CTO) at PRATIMA AI. Architecting AI agent infrastructure, custom software engineering, and platform scale.",
+    linkedinUrl: "https://www.linkedin.com/in/sanjeeva-reddy-ai/",
   },
   {
     name: "Riya",
     role: "CFO & HR",
     image: "/assets/riya.png",
     bio: "Chief Financial Officer & HR Director. Directing financial operations, organizational talent, and administrative practice.",
+    linkedinUrl: "https://www.linkedin.com/company/pratima-ai",
   },
   {
     name: "Varun",
     role: "President",
     image: "/assets/varun.png",
     bio: "President of Strategic Operations. Overseeing enterprise delivery, institutional platform adoption, and client success.",
+    linkedinUrl: "https://www.linkedin.com/company/pratima-ai",
   },
 ] as const;
 
@@ -64,7 +68,7 @@ export default function AboutRoute() {
     "name": "PRATIMA AI",
     "url": `${siteConfig.siteUrl}/about`,
     "logo": `${siteConfig.siteUrl}/assets/og-pratima.png`,
-    "description": "PRATIMA AI is founded by Prashanth (CEO & Founder) and led with Sanjeeva Reddy (CTO).",
+    "description": "PRATIMA AI is founded by Prashanth (CEO & Founder) and led with M Sanjeeva Reddy (CTO).",
     "founder": [
       {
         "@type": "Person",
@@ -81,8 +85,13 @@ export default function AboutRoute() {
       },
       {
         "@type": "Person",
-        "name": "Sanjeeva Reddy",
+        "@id": "https://pratimaai.com/#cto",
+        "name": "M Sanjeeva Reddy",
+        "alternateName": ["Sanjeeva Reddy", "M. Sanjeeva Reddy"],
         "jobTitle": "Chief Technology Officer",
+        "sameAs": ["https://www.linkedin.com/in/sanjeeva-reddy-ai/"],
+        "url": "https://www.linkedin.com/in/sanjeeva-reddy-ai/",
+        "worksFor": { "@type": "Organization", "name": "PRATIMA AI", "url": siteConfig.siteUrl },
       },
       {
         "@type": "Person",
@@ -133,9 +142,20 @@ export default function AboutRoute() {
                   <div className="absolute inset-0 bg-gradient-to-t from-[#090909] via-transparent to-transparent opacity-90" />
                 </div>
                 <div className="p-5 sm:p-6 relative z-10 -mt-12 bg-gradient-to-t from-[#090909] via-[#090909]/95 to-transparent pt-8">
-                  <span className="inline-block px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider bg-[#ffbe4a] text-[#090909] mb-2 sm:mb-3">
-                    {member.role}
-                  </span>
+                  <div className="flex items-center justify-between gap-2 mb-2 sm:mb-3">
+                    <span className="inline-block px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider bg-[#ffbe4a] text-[#090909]">
+                      {member.role}
+                    </span>
+                    <a
+                      href={member.linkedinUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-xs text-[#ffbe4a] hover:underline font-mono"
+                      aria-label={`View ${member.name}'s LinkedIn Profile`}
+                    >
+                      LinkedIn ↗
+                    </a>
+                  </div>
                   <h3 className="text-xl sm:text-2xl font-semibold text-white group-hover:text-[#ffbe4a] transition-colors">
                     {member.name}
                   </h3>
