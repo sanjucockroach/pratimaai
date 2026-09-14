@@ -1,4 +1,5 @@
 import type { MetaFunction } from "react-router";
+import { Link } from "react-router";
 import { ContactActions } from "~/components/ContactActions";
 import { TeamCarouselHero } from "~/components/TeamCarouselHero";
 import { siteConfig } from "~/content/site";
@@ -37,6 +38,7 @@ const realTeamMembers = [
     image: "/assets/prashanth.jpg",
     bio: "Chief Executive Officer & Founder at PRATIMA AI. Leading company strategy, agency growth, and client intelligence partnerships.",
     linkedinUrl: "https://www.linkedin.com/company/pratima-ai",
+    profileUrl: "/about/ceo",
   },
   {
     name: "M Sanjeeva Reddy",
@@ -44,6 +46,7 @@ const realTeamMembers = [
     image: "/assets/sanjeeva.png",
     bio: "Chief Technology Officer (CTO) at PRATIMA AI. Architecting AI agent infrastructure, custom software engineering, and platform scale.",
     linkedinUrl: "https://www.linkedin.com/in/sanjeeva-reddy-ai/",
+    profileUrl: "/about/cto",
   },
   {
     name: "Riya",
@@ -51,6 +54,7 @@ const realTeamMembers = [
     image: "/assets/riya.png",
     bio: "Chief Financial Officer & HR Director. Directing financial operations, organizational talent, and administrative practice.",
     linkedinUrl: "https://www.linkedin.com/company/pratima-ai",
+    profileUrl: "#",
   },
   {
     name: "Varun",
@@ -58,6 +62,7 @@ const realTeamMembers = [
     image: "/assets/varun.png",
     bio: "President of Strategic Operations. Overseeing enterprise delivery, institutional platform adoption, and client success.",
     linkedinUrl: "https://www.linkedin.com/company/pratima-ai",
+    profileUrl: "#",
   },
 ] as const;
 
@@ -162,7 +167,13 @@ export default function AboutRoute() {
                     </a>
                   </div>
                   <h3 className="text-xl sm:text-2xl font-semibold text-white group-hover:text-[#ffbe4a] transition-colors">
-                    {member.name}
+                    {member.profileUrl !== "#" ? (
+                      <Link to={member.profileUrl} className="hover:underline flex items-center justify-between gap-1">
+                        {member.name} <span className="text-xs text-[#ffbe4a] font-normal">Profile →</span>
+                      </Link>
+                    ) : (
+                      member.name
+                    )}
                   </h3>
                   <p className="text-xs text-white/70 mt-2 leading-relaxed">{member.bio}</p>
                 </div>
