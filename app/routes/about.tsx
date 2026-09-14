@@ -122,18 +122,13 @@ export default function AboutRoute() {
       {/* Executive Leadership & Real Team Showcase Section (Directly Below Hero) */}
       <section className="bg-[#090909] text-white py-16 sm:py-24 md:py-32 border-b border-white/10" aria-labelledby="team-leadership-heading">
         <div className="w-[var(--content)] mx-auto px-4 sm:px-6">
-          <div className="mb-10 sm:mb-16 border-b border-white/10 pb-6 sm:pb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
-            <div>
-              <p className="text-[#ffbe4a] text-xs font-mono uppercase tracking-[0.2em] mb-2 sm:mb-3">
-                Executive Leadership
-              </p>
-              <h2 id="team-leadership-heading" className="text-3xl sm:text-5xl md:text-6xl font-light tracking-tight text-white max-w-3xl">
-                The minds & engineering behind PRATIMA AI.
-              </h2>
-            </div>
-            <p className="text-white/80 max-w-md text-sm sm:text-base leading-relaxed">
-              Executive Leadership — Founded by <strong>Prashanth (CEO & Founder)</strong> and co-led with <strong>M Sanjeeva Reddy (Chief Technology Officer / CTO)</strong>.
+          <div className="mb-10 sm:mb-16 border-b border-white/10 pb-6 sm:pb-8">
+            <p className="text-[#ffbe4a] text-xs font-mono uppercase tracking-[0.2em] mb-2 sm:mb-3">
+              Executive Leadership
             </p>
+            <h2 id="team-leadership-heading" className="text-3xl sm:text-5xl md:text-6xl font-light tracking-tight text-white max-w-3xl">
+              The minds & engineering behind PRATIMA AI.
+            </h2>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
