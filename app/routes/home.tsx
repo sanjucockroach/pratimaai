@@ -54,25 +54,32 @@ export default function HomeRoute() {
     "founder": [
       {
         "@type": "Person",
+        "@id": `${siteConfig.siteUrl}/about/ceo#person`,
         "name": "Prashanth",
         "jobTitle": "CEO & Founder",
-        "worksFor": { "@type": "Organization", "name": "PRATIMA AI" },
+        "url": `${siteConfig.siteUrl}/about/ceo`,
+        "sameAs": ["https://www.linkedin.com/company/pratima-ai"],
+        "worksFor": { "@type": "Organization", "name": "PRATIMA AI", "url": siteConfig.siteUrl },
       },
     ],
     "employee": [
       {
         "@type": "Person",
+        "@id": `${siteConfig.siteUrl}/about/ceo#person`,
         "name": "Prashanth",
-        "jobTitle": "CEO & Founder",
+        "jobTitle": "Chief Executive Officer & Founder",
+        "url": `${siteConfig.siteUrl}/about/ceo`,
+        "sameAs": ["https://www.linkedin.com/company/pratima-ai"],
       },
       {
         "@type": "Person",
-        "@id": "https://pratimaai.com/#cto",
+        "@id": `${siteConfig.siteUrl}/about/cto#person`,
         "name": "M Sanjeeva Reddy",
         "alternateName": ["Sanjeeva Reddy", "M. Sanjeeva Reddy"],
         "jobTitle": "Chief Technology Officer",
+        "url": `${siteConfig.siteUrl}/about/cto`,
         "sameAs": ["https://www.linkedin.com/in/sanjeeva-reddy-ai/"],
-        "url": "https://www.linkedin.com/in/sanjeeva-reddy-ai/",
+        "worksFor": { "@type": "Organization", "name": "PRATIMA AI", "url": siteConfig.siteUrl },
       },
       {
         "@type": "Person",

@@ -20,7 +20,9 @@ export function Footer() {
           <p className="utility-label">Explore</p>
           <Link to="/services">Services</Link>
           <Link to="/work">Work</Link>
-          <Link to="/about">About</Link>
+          <Link to="/about">About Team</Link>
+          <Link to="/about/ceo">CEO Profile</Link>
+          <Link to="/about/cto">CTO Profile</Link>
           <Link to="/blog">Blog & Views</Link>
         </div>
         <div>
