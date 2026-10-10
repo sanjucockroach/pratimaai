@@ -80,5 +80,5 @@ test("the About carousel uses its specified mobile geometry", async ({ page }) =
 test("contact details use the configured WhatsApp number and email", async ({ page }) => {
   await page.goto("/contact");
   await expect(page.getByRole("link", { name: /WhatsApp/ })).toHaveAttribute("href", /^https:\/\/wa\.me\/917026811812/);
-  await expect(page.getByRole("link", { name: /Email/ })).toHaveAttribute("href", /^mailto:pratimaai@gmail\.com/);
+  await expect(page.getByRole("link", { name: /Email/ })).toHaveAttribute("href", /^mailto:info@pratimaai\.com/);
 });

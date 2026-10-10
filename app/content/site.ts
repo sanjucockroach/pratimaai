@@ -24,8 +24,16 @@ export interface SiteConfig {
   socialLinks: ReadonlyArray<{ label: string; href: string }>;
 }
 
-const publicEmail = import.meta.env.VITE_PUBLIC_CONTACT_EMAIL?.trim() || "infopratimaai@gmail.com";
+const publicEmail = import.meta.env.VITE_PUBLIC_CONTACT_EMAIL?.trim() || "info@pratimaai.com";
 const publicWhatsapp = import.meta.env.VITE_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "") || "917026811812";
+
+export const teamEmails = {
+  company: "info@pratimaai.com",
+  prashanth: "prashanth@pratimaai.com",
+  sanjeevaReddy: "sanjeevareddy@pratimaai.com",
+  dhanush: "dhanush@pratimaai.com",
+  pranav: "pranav@pratimaai.com",
+} as const;
 
 export const siteConfig: SiteConfig = {
   name: "PRATIMA AI",

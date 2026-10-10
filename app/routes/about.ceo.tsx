@@ -37,6 +37,7 @@ export default function CeoProfileRoute() {
       "name": "PRATIMA AI",
       "url": siteConfig.siteUrl,
     },
+    "email": "prashanth@pratimaai.com",
     "sameAs": ["https://www.linkedin.com/company/pratima-ai"],
     "url": `${siteConfig.siteUrl}/about/ceo`,
     "image": `${siteConfig.siteUrl}/assets/prashanth.jpg`,
@@ -75,14 +76,22 @@ export default function CeoProfileRoute() {
                 <h1 className="text-2xl sm:text-3xl font-bold text-white">Prashanth</h1>
                 <p className="text-xs text-white/60 mt-1">PRATIMA AI Executive Leadership</p>
 
-                <a
-                  href="https://www.linkedin.com/company/pratima-ai"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-4 inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#ffbe4a] hover:underline"
-                >
-                  Connect on LinkedIn <ArrowUpRight size={14} />
-                </a>
+                <div className="mt-4 flex flex-col gap-2">
+                  <a
+                    href="mailto:prashanth@pratimaai.com"
+                    className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-white/80 hover:text-[#ffbe4a] hover:underline"
+                  >
+                    prashanth@pratimaai.com
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/company/pratima-ai"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#ffbe4a] hover:underline"
+                  >
+                    Connect on LinkedIn <ArrowUpRight size={14} />
+                  </a>
+                </div>
               </div>
             </div>
 

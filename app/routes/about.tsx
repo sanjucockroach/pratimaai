@@ -39,6 +39,7 @@ const realTeamMembers = [
     bio: "Chief Executive Officer & Founder at PRATIMA AI. Leading company strategy, agency growth, and client intelligence partnerships.",
     linkedinUrl: "https://www.linkedin.com/company/pratima-ai",
     profileUrl: "/about/ceo",
+    email: "prashanth@pratimaai.com",
   },
   {
     name: "M Sanjeeva Reddy",
@@ -47,6 +48,7 @@ const realTeamMembers = [
     bio: "Chief Technology Officer (CTO) at PRATIMA AI. Architecting AI agent infrastructure, custom software engineering, and platform scale.",
     linkedinUrl: "https://www.linkedin.com/in/sanjeeva-reddy-ai/",
     profileUrl: "/about/cto",
+    email: "sanjeevareddy@pratimaai.com",
   },
   {
     name: "Riya",
@@ -55,6 +57,7 @@ const realTeamMembers = [
     bio: "Chief Financial Officer & HR Director. Directing financial operations, organizational talent, and administrative practice.",
     linkedinUrl: "https://www.linkedin.com/company/pratima-ai",
     profileUrl: "#",
+    email: "info@pratimaai.com",
   },
   {
     name: "Varun",
@@ -63,6 +66,7 @@ const realTeamMembers = [
     bio: "President of Strategic Operations. Overseeing enterprise delivery, institutional platform adoption, and client success.",
     linkedinUrl: "https://www.linkedin.com/company/pratima-ai",
     profileUrl: "#",
+    email: "info@pratimaai.com",
   },
 ] as const;
 
@@ -74,11 +78,13 @@ export default function AboutRoute() {
     "url": `${siteConfig.siteUrl}/about`,
     "logo": `${siteConfig.siteUrl}/assets/og-pratima.png`,
     "description": "PRATIMA AI is founded by Prashanth (CEO & Founder) and led with M Sanjeeva Reddy (CTO).",
+    "email": "info@pratimaai.com",
     "founder": [
       {
         "@type": "Person",
         "name": "Prashanth",
         "jobTitle": "CEO & Founder",
+        "email": "prashanth@pratimaai.com",
         "worksFor": { "@type": "Organization", "name": "PRATIMA AI" },
       },
     ],
@@ -87,6 +93,7 @@ export default function AboutRoute() {
         "@type": "Person",
         "name": "Prashanth",
         "jobTitle": "Chief Executive Officer & Founder",
+        "email": "prashanth@pratimaai.com",
       },
       {
         "@type": "Person",
@@ -94,6 +101,7 @@ export default function AboutRoute() {
         "name": "M Sanjeeva Reddy",
         "alternateName": ["Sanjeeva Reddy", "M. Sanjeeva Reddy"],
         "jobTitle": "Chief Technology Officer",
+        "email": "sanjeevareddy@pratimaai.com",
         "sameAs": ["https://www.linkedin.com/in/sanjeeva-reddy-ai/"],
         "url": "https://www.linkedin.com/in/sanjeeva-reddy-ai/",
         "worksFor": { "@type": "Organization", "name": "PRATIMA AI", "url": siteConfig.siteUrl },
@@ -102,11 +110,25 @@ export default function AboutRoute() {
         "@type": "Person",
         "name": "Riya",
         "jobTitle": "Chief Financial Officer & HR",
+        "email": "info@pratimaai.com",
       },
       {
         "@type": "Person",
         "name": "Varun",
         "jobTitle": "President",
+        "email": "info@pratimaai.com",
+      },
+      {
+        "@type": "Person",
+        "name": "Sai Dhanush",
+        "jobTitle": "Vice President",
+        "email": "dhanush@pratimaai.com",
+      },
+      {
+        "@type": "Person",
+        "name": "Pranav",
+        "jobTitle": "Engineering Team",
+        "email": "pranav@pratimaai.com",
       },
     ],
   };
@@ -170,6 +192,13 @@ export default function AboutRoute() {
                       member.name
                     )}
                   </h3>
+                  <a
+                    href={`mailto:${member.email}`}
+                    className="text-[11px] font-mono text-white/60 hover:text-[#ffbe4a] hover:underline mt-1 block"
+                    aria-label={`Email ${member.name} at ${member.email}`}
+                  >
+                    {member.email}
+                  </a>
                   <p className="text-xs text-white/70 mt-2 leading-relaxed">{member.bio}</p>
                 </div>
               </div>

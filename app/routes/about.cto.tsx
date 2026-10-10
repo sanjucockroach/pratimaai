@@ -38,6 +38,7 @@ export default function CtoProfileRoute() {
       "name": "PRATIMA AI",
       "url": siteConfig.siteUrl,
     },
+    "email": "sanjeevareddy@pratimaai.com",
     "sameAs": ["https://www.linkedin.com/in/sanjeeva-reddy-ai/"],
     "url": "https://www.linkedin.com/in/sanjeeva-reddy-ai/",
     "image": `${siteConfig.siteUrl}/assets/sanjeeva.png`,
@@ -76,14 +77,22 @@ export default function CtoProfileRoute() {
                 <h1 className="text-2xl sm:text-3xl font-bold text-white">M Sanjeeva Reddy</h1>
                 <p className="text-xs text-white/60 mt-1">Chief Technology Officer (CTO) at PRATIMA AI</p>
 
-                <a
-                  href="https://www.linkedin.com/in/sanjeeva-reddy-ai/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-4 inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#ffbe4a] hover:underline"
-                >
-                  View LinkedIn Profile <ArrowUpRight size={14} />
-                </a>
+                <div className="mt-4 flex flex-col gap-2">
+                  <a
+                    href="mailto:sanjeevareddy@pratimaai.com"
+                    className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-white/80 hover:text-[#ffbe4a] hover:underline"
+                  >
+                    sanjeevareddy@pratimaai.com
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/sanjeeva-reddy-ai/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#ffbe4a] hover:underline"
+                  >
+                    View LinkedIn Profile <ArrowUpRight size={14} />
+                  </a>
+                </div>
               </div>
             </div>
 

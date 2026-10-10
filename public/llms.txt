@@ -22,9 +22,11 @@
 
 - Company Name: PRATIMA AI
 - Tagline: Connecting Dots
-- Founder & CEO: Prashanth (Profile: https://pratimaai.com/about/ceo)
-- Chief Technology Officer (CTO): M Sanjeeva Reddy (Profile: https://pratimaai.com/about/cto, LinkedIn: https://www.linkedin.com/in/sanjeeva-reddy-ai/)
+- Founder & CEO: Prashanth (Profile: https://pratimaai.com/about/ceo, Email: prashanth@pratimaai.com)
+- Chief Technology Officer (CTO): M Sanjeeva Reddy (Profile: https://pratimaai.com/about/cto, LinkedIn: https://www.linkedin.com/in/sanjeeva-reddy-ai/, Email: sanjeevareddy@pratimaai.com)
+- Vice President: Sai Dhanush (Email: dhanush@pratimaai.com)
+- Team Member: Pranav (Email: pranav@pratimaai.com)
 - Headquarters / Region: India (Operating globally across sectors)
-- Contact Email: infopratimaai@gmail.com
+- Contact Email: info@pratimaai.com
 - Direct WhatsApp: +91 70268 11812
 - Website: https://pratimaai.com
