@@ -33,6 +33,7 @@ export const teamEmails = {
   sanjeevaReddy: "sanjeevareddy@pratimaai.com",
   dhanush: "dhanush@pratimaai.com",
   pranav: "pranav@pratimaai.com",
+  bhargavi: "info@pratimaai.com",
 } as const;
 
 export const siteConfig: SiteConfig = {

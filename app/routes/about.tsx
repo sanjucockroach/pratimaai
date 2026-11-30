@@ -68,6 +68,15 @@ const realTeamMembers = [
     profileUrl: "#",
     email: "info@pratimaai.com",
   },
+  {
+    name: "Bhargavi",
+    role: "Chief Accounts Officer (CAO)",
+    image: "/assets/Bhargavi.png",
+    bio: "Chief Accounts Officer (CAO) at PRATIMA AI. Directing financial accounting, statutory compliance, corporate reporting, and fiscal administration.",
+    linkedinUrl: "https://www.linkedin.com/company/pratima-ai",
+    profileUrl: "#",
+    email: "info@pratimaai.com",
+  },
 ] as const;
 
 export default function AboutRoute() {
@@ -120,6 +129,12 @@ export default function AboutRoute() {
       },
       {
         "@type": "Person",
+        "name": "Bhargavi",
+        "jobTitle": "Chief Accounts Officer (CAO)",
+        "email": "info@pratimaai.com",
+      },
+      {
+        "@type": "Person",
         "name": "Sai Dhanush",
         "jobTitle": "Vice President",
         "email": "dhanush@pratimaai.com",
@@ -153,7 +168,7 @@ export default function AboutRoute() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 sm:gap-8">
             {realTeamMembers.map((member) => (
               <div
                 key={member.name}
@@ -169,7 +184,7 @@ export default function AboutRoute() {
                   <div className="absolute inset-0 bg-gradient-to-t from-[#090909] via-transparent to-transparent opacity-90" />
                 </div>
                 <div className="p-5 sm:p-6 relative z-10 -mt-12 bg-gradient-to-t from-[#090909] via-[#090909]/95 to-transparent pt-8">
-                  <div className="flex items-center justify-between gap-2 mb-2 sm:mb-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-2 sm:mb-3">
                     <span className="inline-block px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider bg-[#ffbe4a] text-[#090909]">
                       {member.role}
                     </span>

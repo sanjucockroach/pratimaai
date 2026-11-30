@@ -98,6 +98,12 @@ export default function HomeRoute() {
       },
       {
         "@type": "Person",
+        "name": "Bhargavi",
+        "jobTitle": "Chief Accounts Officer (CAO)",
+        "email": "info@pratimaai.com",
+      },
+      {
+        "@type": "Person",
         "name": "Sai Dhanush",
         "jobTitle": "Vice President",
         "email": "dhanush@pratimaai.com",

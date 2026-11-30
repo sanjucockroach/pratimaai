@@ -44,10 +44,10 @@ export const COMPANY_KNOWLEDGE: KnowledgeItem[] = [
     },
   },
   {
-    topics: ["team", "founder", "ceo", "leadership", "prashanth", "sanjeeva", "riya", "varun", "sai dhanush", "who works"],
+    topics: ["team", "founder", "ceo", "leadership", "prashanth", "sanjeeva", "riya", "varun", "bhargavi", "cao", "accounts", "sai dhanush", "who works"],
     title: "Leadership & Team",
     content:
-      "Our leadership team includes:\n• Prashanth — CEO & Founder\n• Sanjeeva Reddy — CTO\n• Riya — CFO & HR\n• Varun — President\n• Sai Dhanush — Vice President\nYou can connect with each team member on our About page via their LinkedIn profiles.",
+      "Our leadership team includes:\n• Prashanth — CEO & Founder\n• Sanjeeva Reddy — CTO\n• Riya — CFO & HR\n• Bhargavi — Chief Accounts Officer (CAO)\n• Varun — President\n• Sai Dhanush — Vice President\nYou can connect with each team member on our About page via their LinkedIn profiles.",
     suggestedAction: {
       label: "Meet the Team",
       url: "/about",
